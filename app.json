@@ -1,0 +1,29 @@
+{
+    "expo": {
+        "name": "techmarket-app",
+        "slug": "techmarket-app",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "light",
+        "splash": {
+            "image": "./assets/splash.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#EDEFEE"
+        },
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.techmarket.app"
+        },
+        "android": {
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#EDEFEE"
+            },
+            "package": "com.techmarket.app"
+        },
+        "web": {
+            "favicon": "./assets/favicon.png"
+        }
+    }
+}
